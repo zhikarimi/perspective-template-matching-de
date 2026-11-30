@@ -1,0 +1,17 @@
+# MATLAB temporary and autosave files
+*.asv
+*.m~
+*.mlapp~
+*.fig~
+slprj/
+*.mex*
+
+# Input test images (add your own source.jpg and template.jpg locally)
+source.jpg
+template.jpg
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
